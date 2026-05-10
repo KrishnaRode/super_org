@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendJob version="7.3.1" jobName="JOB_LOAD_RETURNS" jobType="Standard">
+  <Parameters>
+    <Parameter name="ENV"           value="prod"/>
+    <Parameter name="WATERMARK_TS"  value="1970-01-01"/>
+    <Parameter name="BATCH_ID"      value="0"/>
+  </Parameters>
+  <Connections>
+    <Connection name="MYSQL_OSS" type="MySQL" host="oss-mysql" port="3306" db="marketplace_oss" user="${context.MYSQL_USER}"/>
+    <Connection name="MYSQL_DW"  type="MySQL" host="dw-mysql"  port="3306" db="marketplace_dw"  user="${context.MYSQL_USER}"/>
+  </Connections>
+  <Components>
+    <Component id="tDBInput_1" type="tDBInput" connection="MYSQL_OSS">
+      <Parameter name="QUERY">
+        SELECT * FROM `stg_return_request` WHERE updated_ts > '${context.WATERMARK_TS}'
+      </Parameter>
+      <Schema>
+        <Field name="id"          type="id_Long"      length="19" key="true"/>
+        <Field name="payload"     type="id_String"    length="4000"/>
+        <Field name="updated_ts"  type="id_Date"      pattern="yyyy-MM-dd HH:mm:ss"/>
+      </Schema>
+    </Component>
+    <Component id="tMap_1" type="tMap" outputs="output_main,output_reject">
+      <Variables>
+        <Variable name="batch_id"  expr="(Long)${context.BATCH_ID}"/>
+        <Variable name="loaded_ts" expr="TalendDate.getCurrentDate()"/>
+      </Variables>
+      <Output name="output_main">
+        <Filter expr="row1.id != null"/>
+      </Output>
+    </Component>
+    <Component id="tDBLookup_1" type="tDBLookup" connection="MYSQL_DW">
+      <Parameter name="QUERY">SELECT seller_id, seller_code FROM dim_seller</Parameter>
+      <Parameter name="MATCH_MODE">FIRST_MATCH</Parameter>
+    </Component>
+    <Component id="tDBOutput_1" type="tDBOutput" connection="MYSQL_DW">
+      <Parameter name="ACTION">UPDATE_OR_INSERT</Parameter>
+      <Parameter name="TABLE">fact_return</Parameter>
+    </Component>
+    <Component id="tLogCatcher_1" type="tLogCatcher"/>
+    <Component id="tDie_1" type="tDie">
+      <Parameter name="ON_ERROR">true</Parameter>
+    </Component>
+  </Components>
+  <Connections>
+    <Connection from="tDBInput_1" to="tDBLookup_1" type="Row" label="row1"/>
+    <Connection from="tDBLookup_1" to="tMap_1" type="Row" label="row2"/>
+    <Connection from="tMap_1" to="tDBOutput_1" type="Row" label="output_main"/>
+    <Connection from="tLogCatcher_1" to="tDie_1" type="Trigger"/>
+  </Connections>
+</TalendJob>
