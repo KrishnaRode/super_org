@@ -1,0 +1,457 @@
+{
+  "job_id": "prjx-prjx-efb61d5-flow-talend-808f5e",
+  "source_type": "talend",
+  "target_type": "airflow",
+  "category": "flow",
+  "count": 5,
+  "used_ddl": false,
+  "ddl_stmt_count": 0,
+  "files": [
+    {
+      "artifact_name": "workflows/talend_001_load_order.xml",
+      "output_relpath": "converted/talend_001_load_order.py",
+      "bytes": 4327
+    },
+    {
+      "artifact_name": "workflows/talend_002_load_order_item.xml",
+      "output_relpath": "converted/talend_002_load_order_item.py",
+      "bytes": 4604
+    },
+    {
+      "artifact_name": "workflows/talend_003_load_listing_scd2.xml",
+      "output_relpath": "converted/talend_003_load_listing_scd2.py",
+      "bytes": 6192
+    },
+    {
+      "artifact_name": "workflows/talend_004_load_return_request.xml",
+      "output_relpath": "converted/talend_004_load_return_request.py",
+      "bytes": 6382
+    },
+    {
+      "artifact_name": "workflows/talend_005_seller_scorecard.xml",
+      "output_relpath": "converted/talend_005_seller_scorecard.py",
+      "bytes": 6936
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_name": "workflows/talend_001_load_order.xml",
+      "output_relpath": "converted/talend_001_load_order.py",
+      "bytes": 4327,
+      "quality": {
+        "score": 100,
+        "status": "PASS",
+        "mode": "llm_batch",
+        "validation": {
+          "ok": true,
+          "errors": [],
+          "hard_errors": [],
+          "soft_errors": [],
+          "mode": "on"
+        },
+        "trail": {
+          "layers": {
+            "L8": {
+              "num": 8,
+              "name": "syntax_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "L10": {
+              "num": 10,
+              "name": "auto_repair",
+              "ran": false,
+              "result": "not_needed",
+              "evidence": {
+                "reason": "syntax_validation_ok"
+              }
+            },
+            "L9": {
+              "num": 9,
+              "name": "compile_friendly_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "errors": []
+              }
+            },
+            "L12": {
+              "num": 12,
+              "name": "semantic_scoring",
+              "ran": true,
+              "result": "Sampled_Out",
+              "evidence": {
+                "score": null,
+                "status": "Sampled_Out"
+              }
+            }
+          },
+          "blended_score": 100,
+          "final_status": "PASS"
+        }
+      },
+      "semantic_score": null,
+      "semantic_status": "Sampled_Out",
+      "trail_relpath": "traces/talend_001_load_order.xml.trace.json"
+    },
+    {
+      "artifact_name": "workflows/talend_002_load_order_item.xml",
+      "output_relpath": "converted/talend_002_load_order_item.py",
+      "bytes": 4604,
+      "quality": {
+        "score": 100,
+        "status": "PASS",
+        "mode": "llm_batch",
+        "validation": {
+          "ok": true,
+          "errors": [],
+          "hard_errors": [],
+          "soft_errors": [],
+          "mode": "on"
+        },
+        "trail": {
+          "layers": {
+            "L8": {
+              "num": 8,
+              "name": "syntax_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "L10": {
+              "num": 10,
+              "name": "auto_repair",
+              "ran": false,
+              "result": "not_needed",
+              "evidence": {
+                "reason": "syntax_validation_ok"
+              }
+            },
+            "L9": {
+              "num": 9,
+              "name": "compile_friendly_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "errors": []
+              }
+            },
+            "L12": {
+              "num": 12,
+              "name": "semantic_scoring",
+              "ran": true,
+              "result": "Sampled_Out",
+              "evidence": {
+                "score": null,
+                "status": "Sampled_Out"
+              }
+            }
+          },
+          "blended_score": 100,
+          "final_status": "PASS"
+        }
+      },
+      "semantic_score": null,
+      "semantic_status": "Sampled_Out",
+      "trail_relpath": "traces/talend_002_load_order_item.xml.trace.json"
+    },
+    {
+      "artifact_name": "workflows/talend_003_load_listing_scd2.xml",
+      "output_relpath": "converted/talend_003_load_listing_scd2.py",
+      "bytes": 6192,
+      "quality": {
+        "score": 100,
+        "status": "PASS",
+        "mode": "llm_batch",
+        "validation": {
+          "ok": true,
+          "errors": [],
+          "hard_errors": [],
+          "soft_errors": [],
+          "mode": "on"
+        },
+        "trail": {
+          "layers": {
+            "L8": {
+              "num": 8,
+              "name": "syntax_validation",
+              "ran": true,
+              "result": "errors",
+              "evidence": {
+                "ok": false,
+                "errors": [
+                  "python syntax error: line 195: invalid syntax"
+                ]
+              }
+            },
+            "L10": {
+              "num": 10,
+              "name": "auto_repair",
+              "ran": true,
+              "result": "repaired_ok",
+              "evidence": {
+                "repair_count_in_batch": 1,
+                "post_repair_ok": true
+              }
+            },
+            "L9": {
+              "num": 9,
+              "name": "compile_friendly_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "errors": []
+              }
+            },
+            "L12": {
+              "num": 12,
+              "name": "semantic_scoring",
+              "ran": true,
+              "result": "Sampled_Out",
+              "evidence": {
+                "score": null,
+                "status": "Sampled_Out"
+              }
+            }
+          },
+          "blended_score": 100,
+          "final_status": "PASS"
+        }
+      },
+      "semantic_score": null,
+      "semantic_status": "Sampled_Out",
+      "trail_relpath": "traces/talend_003_load_listing_scd2.xml.trace.json"
+    },
+    {
+      "artifact_name": "workflows/talend_004_load_return_request.xml",
+      "output_relpath": "converted/talend_004_load_return_request.py",
+      "bytes": 6382,
+      "quality": {
+        "score": 100,
+        "status": "PASS",
+        "mode": "llm_batch",
+        "validation": {
+          "ok": true,
+          "errors": [],
+          "hard_errors": [],
+          "soft_errors": [],
+          "mode": "on"
+        },
+        "trail": {
+          "layers": {
+            "L8": {
+              "num": 8,
+              "name": "syntax_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "L10": {
+              "num": 10,
+              "name": "auto_repair",
+              "ran": false,
+              "result": "not_needed",
+              "evidence": {
+                "reason": "syntax_validation_ok"
+              }
+            },
+            "L9": {
+              "num": 9,
+              "name": "compile_friendly_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "errors": []
+              }
+            },
+            "L12": {
+              "num": 12,
+              "name": "semantic_scoring",
+              "ran": true,
+              "result": "Sampled_Out",
+              "evidence": {
+                "score": null,
+                "status": "Sampled_Out"
+              }
+            }
+          },
+          "blended_score": 100,
+          "final_status": "PASS"
+        }
+      },
+      "semantic_score": null,
+      "semantic_status": "Sampled_Out",
+      "trail_relpath": "traces/talend_004_load_return_request.xml.trace.json"
+    },
+    {
+      "artifact_name": "workflows/talend_005_seller_scorecard.xml",
+      "output_relpath": "converted/talend_005_seller_scorecard.py",
+      "bytes": 6936,
+      "quality": {
+        "score": 100,
+        "status": "PASS",
+        "mode": "llm_batch",
+        "validation": {
+          "ok": true,
+          "errors": [],
+          "hard_errors": [],
+          "soft_errors": [],
+          "mode": "on"
+        },
+        "trail": {
+          "layers": {
+            "L8": {
+              "num": 8,
+              "name": "syntax_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "ok": true,
+                "errors": []
+              }
+            },
+            "L10": {
+              "num": 10,
+              "name": "auto_repair",
+              "ran": false,
+              "result": "not_needed",
+              "evidence": {
+                "reason": "syntax_validation_ok"
+              }
+            },
+            "L9": {
+              "num": 9,
+              "name": "compile_friendly_validation",
+              "ran": true,
+              "result": "ok",
+              "evidence": {
+                "errors": []
+              }
+            },
+            "L12": {
+              "num": 12,
+              "name": "semantic_scoring",
+              "ran": true,
+              "result": "Sampled_Out",
+              "evidence": {
+                "score": null,
+                "status": "Sampled_Out"
+              }
+            }
+          },
+          "blended_score": 100,
+          "final_status": "PASS"
+        }
+      },
+      "semantic_score": null,
+      "semantic_status": "Sampled_Out",
+      "trail_relpath": "traces/talend_005_seller_scorecard.xml.trace.json"
+    }
+  ],
+  "quality_summary": {
+    "avg_score": 100,
+    "blended_score": 97,
+    "pass_pct": 100,
+    "total": 5,
+    "pass": 5,
+    "validation_fail": 0,
+    "validation_errors": {},
+    "semantic_avg": null,
+    "semantic_status": "NA",
+    "ddl_compat_avg": null
+  },
+  "metrics": {
+    "ddl_diff_summary": {
+      "missing_tables": 0,
+      "missing_columns": 0,
+      "type_mismatch": 0
+    }
+  },
+  "report_csv_in_zip": true,
+  "trail_summary": {
+    "job_id": "prjx-prjx-efb61d5-flow-talend-808f5e",
+    "category": "flow",
+    "module": "batch",
+    "source_type": "talend",
+    "target_type": "airflow",
+    "artifact_count": 5,
+    "layers": {
+      "L1": {
+        "name": "dialect_detect",
+        "ran_count": 5,
+        "ok_count": 5
+      },
+      "L2": {
+        "name": "chunking",
+        "ran_count": 5,
+        "ok_count": 5
+      },
+      "L3": {
+        "name": "llm_conversion",
+        "ran_count": 5,
+        "ok_count": 5
+      },
+      "L4": {
+        "name": "sanitization",
+        "ran_count": 0,
+        "ok_count": 0
+      },
+      "L5": {
+        "name": "deterministic_rewrites",
+        "ran_count": 0,
+        "ok_count": 0
+      },
+      "L6": {
+        "name": "schema_engine_type_mapping",
+        "ran_count": 0,
+        "ok_count": 0
+      },
+      "L7": {
+        "name": "sqlglot_transpile",
+        "ran_count": 0,
+        "ok_count": 0
+      },
+      "L8": {
+        "name": "syntax_validation",
+        "ran_count": 5,
+        "ok_count": 4
+      },
+      "L9": {
+        "name": "compile_friendly_validation",
+        "ran_count": 5,
+        "ok_count": 5
+      },
+      "L10": {
+        "name": "auto_repair",
+        "ran_count": 1,
+        "ok_count": 1
+      },
+      "L11": {
+        "name": "sync_reconvert",
+        "ran_count": 0,
+        "ok_count": 0
+      },
+      "L12": {
+        "name": "semantic_scoring",
+        "ran_count": 5,
+        "ok_count": 0
+      },
+      "L13": {
+        "name": "blended_quality_score",
+        "ran_count": 5,
+        "ok_count": 5
+      }
+    },
+    "blended_score": 97
+  }
+}

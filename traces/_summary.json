@@ -1,0 +1,76 @@
+{
+  "job_id": "prjx-prjx-efb61d5-flow-talend-808f5e",
+  "category": "flow",
+  "module": "batch",
+  "source_type": "talend",
+  "target_type": "airflow",
+  "artifact_count": 5,
+  "layers": {
+    "L1": {
+      "name": "dialect_detect",
+      "ran_count": 5,
+      "ok_count": 5
+    },
+    "L2": {
+      "name": "chunking",
+      "ran_count": 5,
+      "ok_count": 5
+    },
+    "L3": {
+      "name": "llm_conversion",
+      "ran_count": 5,
+      "ok_count": 5
+    },
+    "L4": {
+      "name": "sanitization",
+      "ran_count": 0,
+      "ok_count": 0
+    },
+    "L5": {
+      "name": "deterministic_rewrites",
+      "ran_count": 0,
+      "ok_count": 0
+    },
+    "L6": {
+      "name": "schema_engine_type_mapping",
+      "ran_count": 0,
+      "ok_count": 0
+    },
+    "L7": {
+      "name": "sqlglot_transpile",
+      "ran_count": 0,
+      "ok_count": 0
+    },
+    "L8": {
+      "name": "syntax_validation",
+      "ran_count": 5,
+      "ok_count": 4
+    },
+    "L9": {
+      "name": "compile_friendly_validation",
+      "ran_count": 5,
+      "ok_count": 5
+    },
+    "L10": {
+      "name": "auto_repair",
+      "ran_count": 1,
+      "ok_count": 1
+    },
+    "L11": {
+      "name": "sync_reconvert",
+      "ran_count": 0,
+      "ok_count": 0
+    },
+    "L12": {
+      "name": "semantic_scoring",
+      "ran_count": 5,
+      "ok_count": 0
+    },
+    "L13": {
+      "name": "blended_quality_score",
+      "ran_count": 5,
+      "ok_count": 5
+    }
+  },
+  "blended_score": 97
+}

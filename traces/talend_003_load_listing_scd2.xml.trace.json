@@ -1,0 +1,90 @@
+{
+  "artifact_name": "workflows/talend_003_load_listing_scd2.xml",
+  "output_relpath": "converted/talend_003_load_listing_scd2.py",
+  "category": "flow",
+  "module": "batch",
+  "source_type": "talend",
+  "target_type": "airflow",
+  "final_status": "PASS",
+  "final_score": 100,
+  "semantic_score": null,
+  "semantic_status": "Sampled_Out",
+  "confidence": null,
+  "confidence_level": null,
+  "review_flags": [],
+  "notes": [],
+  "layers": {
+    "L8": {
+      "num": 8,
+      "name": "syntax_validation",
+      "ran": true,
+      "result": "errors",
+      "evidence": {
+        "ok": false,
+        "errors": [
+          "python syntax error: line 195: invalid syntax"
+        ]
+      }
+    },
+    "L10": {
+      "num": 10,
+      "name": "auto_repair",
+      "ran": true,
+      "result": "repaired_ok",
+      "evidence": {
+        "repair_count_in_batch": 1,
+        "post_repair_ok": true
+      }
+    },
+    "L9": {
+      "num": 9,
+      "name": "compile_friendly_validation",
+      "ran": true,
+      "result": "ok",
+      "evidence": {
+        "errors": []
+      }
+    },
+    "L12": {
+      "num": 12,
+      "name": "semantic_scoring",
+      "ran": true,
+      "result": "Sampled_Out",
+      "evidence": {
+        "score": null,
+        "status": "Sampled_Out"
+      }
+    },
+    "L1": {
+      "num": 1,
+      "name": "dialect_detect",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L2": {
+      "num": 2,
+      "name": "chunking",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L3": {
+      "num": 3,
+      "name": "llm_conversion",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L13": {
+      "num": 13,
+      "name": "blended_quality_score",
+      "ran": true,
+      "result": "PASS",
+      "evidence": {
+        "score": 100,
+        "semantic_score": null
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+artifact_name,output_relpath,score,status,notes,validation_errors,ddl_compatibility_score,ddl_top_mismatch_columns,bytes
+workflows/talend_001_load_order.xml,converted/talend_001_load_order.py,100,PASS,,,,,4327
+workflows/talend_002_load_order_item.xml,converted/talend_002_load_order_item.py,100,PASS,,,,,4604
+workflows/talend_003_load_listing_scd2.xml,converted/talend_003_load_listing_scd2.py,100,PASS,,,,,6192
+workflows/talend_004_load_return_request.xml,converted/talend_004_load_return_request.py,100,PASS,,,,,6382
+workflows/talend_005_seller_scorecard.xml,converted/talend_005_seller_scorecard.py,100,PASS,,,,,6936

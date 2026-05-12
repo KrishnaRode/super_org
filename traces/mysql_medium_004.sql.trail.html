@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Conversion trail — sql/mysql_medium_004.sql</title><style>body{font:14px/1.5 system-ui,-apple-system,sans-serif;margin:24px;color:#111}h1{font-size:18px;margin:0 0 8px}h2{font-size:14px;margin:18px 0 6px;color:#374151}table{border-collapse:collapse;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f9fafb}.meta{color:#6b7280;font-size:12px}</style></head><body><h1>Conversion Trail — sql/mysql_medium_004.sql</h1><div class='meta'>Job prjx-prjx-efb61d5-query-sqlserver-d51afb · sqlserver → bigquery · final: <strong>PASS</strong> (100)</div><h2>Per-layer evidence</h2><table><thead><tr><th>#</th><th>Layer</th><th>Status</th><th>Result</th><th>Evidence</th></tr></thead><tbody><tr><td>L1</td><td>dialect_detect</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L2</td><td>chunking</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L3</td><td>llm_conversion</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L4</td><td>sanitization</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>comments_stripped</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "before_bytes": 976,
+  "after_bytes": 976,
+  "commentary_only": false
+}</pre></td></tr><tr><td>L5</td><td>deterministic_rewrites</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>no-op</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "applied_count": 0,
+  "applied_names": []
+}</pre></td></tr><tr><td>L8</td><td>syntax_validation</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>errors</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "ok": false,
+  "errors": [
+    "sqlglot parse error (bigquery): 'Select' object has no attribute 'to_sql'"
+  ]
+}</pre></td></tr><tr><td>L9</td><td>compile_friendly_validation</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>ok</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "errors": []
+}</pre></td></tr><tr><td>L10</td><td>auto_repair</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>repair_attempted_still_invalid</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "repair_count_in_batch": 4,
+  "post_repair_ok": false
+}</pre></td></tr><tr><td>L12</td><td>semantic_scoring</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>Sampled_Out</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "score": null,
+  "status": "Sampled_Out"
+}</pre></td></tr><tr><td>L13</td><td>blended_quality_score</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>PASS</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "score": 100,
+  "semantic_score": null
+}</pre></td></tr></tbody></table><h2>Notes</h2><pre style='background:#f9fafb;padding:8px;border:1px solid #e5e7eb'>[]</pre></body></html>

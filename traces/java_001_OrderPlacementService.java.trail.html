@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Conversion trail — code/java_001_OrderPlacementService.java</title><style>body{font:14px/1.5 system-ui,-apple-system,sans-serif;margin:24px;color:#111}h1{font-size:18px;margin:0 0 8px}h2{font-size:14px;margin:18px 0 6px;color:#374151}table{border-collapse:collapse;width:100%}th,td{border:1px solid #e5e7eb;padding:6px 8px;vertical-align:top;text-align:left}th{background:#f9fafb}.meta{color:#6b7280;font-size:12px}</style></head><body><h1>Conversion Trail — code/java_001_OrderPlacementService.java</h1><div class='meta'>Job prjx-prjx-efb61d5-code-java-06aed8 · java → python · final: <strong>FAIL</strong> (0)</div><h2>Per-layer evidence</h2><table><thead><tr><th>#</th><th>Layer</th><th>Status</th><th>Result</th><th>Evidence</th></tr></thead><tbody><tr><td>L1</td><td>dialect_detect</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L2</td><td>chunking</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L3</td><td>llm_conversion</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>implied</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace"></pre></td></tr><tr><td>L8</td><td>syntax_validation</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>errors</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "ok": false,
+  "errors": [
+    "unbalanced parentheses"
+  ]
+}</pre></td></tr><tr><td>L9</td><td>compile_friendly_validation</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>errors</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "errors": [
+    "PARSE_ERROR: unbalanced parentheses"
+  ]
+}</pre></td></tr><tr><td>L10</td><td>auto_repair</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>repair_attempted_still_invalid</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "repair_count_in_batch": 1,
+  "post_repair_ok": false
+}</pre></td></tr><tr><td>L12</td><td>semantic_scoring</td><td><span style="color:#9ca3af;font-weight:600">skipped</span></td><td>NA</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "score": null,
+  "status": "NA"
+}</pre></td></tr><tr><td>L13</td><td>blended_quality_score</td><td><span style="color:#16a34a;font-weight:600">ran</span></td><td>FAIL</td><td><pre style="margin:0;white-space:pre-wrap;font:11px ui-monospace,monospace">{
+  "score": 0,
+  "semantic_score": null
+}</pre></td></tr></tbody></table><h2>Notes</h2><pre style='background:#f9fafb;padding:8px;border:1px solid #e5e7eb'>[
+  "validation:PARSE_ERROR: unbalanced parentheses"
+]</pre></body></html>
