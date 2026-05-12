@@ -1,0 +1,87 @@
+{
+  "artifact_name": "code/java_002_SearchIndexSyncListener.java",
+  "output_relpath": "converted/java_002_SearchIndexSyncListener.py",
+  "category": "code",
+  "module": "batch",
+  "source_type": "java",
+  "target_type": "python",
+  "final_status": "PASS",
+  "final_score": 100,
+  "semantic_score": null,
+  "semantic_status": "Sampled_Out",
+  "confidence": null,
+  "confidence_level": null,
+  "review_flags": [],
+  "notes": [],
+  "layers": {
+    "L8": {
+      "num": 8,
+      "name": "syntax_validation",
+      "ran": true,
+      "result": "ok",
+      "evidence": {
+        "ok": true,
+        "errors": []
+      }
+    },
+    "L10": {
+      "num": 10,
+      "name": "auto_repair",
+      "ran": false,
+      "result": "not_needed",
+      "evidence": {
+        "reason": "syntax_validation_ok"
+      }
+    },
+    "L9": {
+      "num": 9,
+      "name": "compile_friendly_validation",
+      "ran": true,
+      "result": "ok",
+      "evidence": {
+        "errors": []
+      }
+    },
+    "L12": {
+      "num": 12,
+      "name": "semantic_scoring",
+      "ran": true,
+      "result": "Sampled_Out",
+      "evidence": {
+        "score": null,
+        "status": "Sampled_Out"
+      }
+    },
+    "L1": {
+      "num": 1,
+      "name": "dialect_detect",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L2": {
+      "num": 2,
+      "name": "chunking",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L3": {
+      "num": 3,
+      "name": "llm_conversion",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L13": {
+      "num": 13,
+      "name": "blended_quality_score",
+      "ran": true,
+      "result": "PASS",
+      "evidence": {
+        "score": 100,
+        "semantic_score": null
+      }
+    }
+  }
+}

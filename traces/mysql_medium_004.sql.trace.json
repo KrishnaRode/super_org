@@ -1,0 +1,111 @@
+{
+  "artifact_name": "sql/mysql_medium_004.sql",
+  "output_relpath": "converted/mysql_medium_004.sql",
+  "category": "query",
+  "module": "batch",
+  "source_type": "sqlserver",
+  "target_type": "bigquery",
+  "final_status": "PASS",
+  "final_score": 100,
+  "semantic_score": null,
+  "semantic_status": "Sampled_Out",
+  "confidence": null,
+  "confidence_level": null,
+  "review_flags": [],
+  "notes": [],
+  "layers": {
+    "L5": {
+      "num": 5,
+      "name": "deterministic_rewrites",
+      "ran": true,
+      "result": "no-op",
+      "evidence": {
+        "applied_count": 0,
+        "applied_names": []
+      }
+    },
+    "L4": {
+      "num": 4,
+      "name": "sanitization",
+      "ran": true,
+      "result": "comments_stripped",
+      "evidence": {
+        "before_bytes": 976,
+        "after_bytes": 976,
+        "commentary_only": false
+      }
+    },
+    "L8": {
+      "num": 8,
+      "name": "syntax_validation",
+      "ran": true,
+      "result": "errors",
+      "evidence": {
+        "ok": false,
+        "errors": [
+          "sqlglot parse error (bigquery): 'Select' object has no attribute 'to_sql'"
+        ]
+      }
+    },
+    "L10": {
+      "num": 10,
+      "name": "auto_repair",
+      "ran": true,
+      "result": "repair_attempted_still_invalid",
+      "evidence": {
+        "repair_count_in_batch": 4,
+        "post_repair_ok": false
+      }
+    },
+    "L9": {
+      "num": 9,
+      "name": "compile_friendly_validation",
+      "ran": true,
+      "result": "ok",
+      "evidence": {
+        "errors": []
+      }
+    },
+    "L12": {
+      "num": 12,
+      "name": "semantic_scoring",
+      "ran": true,
+      "result": "Sampled_Out",
+      "evidence": {
+        "score": null,
+        "status": "Sampled_Out"
+      }
+    },
+    "L1": {
+      "num": 1,
+      "name": "dialect_detect",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L2": {
+      "num": 2,
+      "name": "chunking",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L3": {
+      "num": 3,
+      "name": "llm_conversion",
+      "ran": true,
+      "result": "implied",
+      "evidence": null
+    },
+    "L13": {
+      "num": 13,
+      "name": "blended_quality_score",
+      "ran": true,
+      "result": "PASS",
+      "evidence": {
+        "score": 100,
+        "semantic_score": null
+      }
+    }
+  }
+}
